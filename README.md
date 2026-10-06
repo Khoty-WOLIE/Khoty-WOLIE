@@ -1,8 +1,8 @@
 #  Hello, je suis Khoty WOLIE !  
 
-## Ingénieur IA | Data Scientist | Data Analyst | Business Analyst | Chef de Projet en Intelligence Artificielle | Product Owner | Scrum Master | Spécialiste Big Data & Machine Learning
+## Expertise en Science des Données | Ingénierie de l’IA | Pilotage de projets digitaux
 
-Bienvenue sur mon GitHub ! Ici, tu trouveras plus d’une vingtaine de projets en **Data Science, Machine Learning et Data Engineering**.
+Bienvenue sur mon GitHub ! Ici, tu trouveras plus d’une vingtaine de projets en **Data Science, Machine Learning, DeepLearning et Data Engineering**.
 
 ---
 
