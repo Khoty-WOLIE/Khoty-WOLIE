@@ -48,7 +48,8 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
   <img src="https://skillicons.dev/icons?i=vue,angular,svelte,flutter,tailwind,prisma,selenium,jest,vitest,figma&perline=10" alt="Interfaces et tests" /><br/>
   <img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,vercel,netlify,heroku,firebase,supabase,nginx&perline=10" alt="Cloud et hébergement" /><br/>
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,git,github,githubactions,gitlab,jenkins,grafana&perline=10" alt="DevOps et MLOps" /><br/>
-  <img src="https://skillicons.dev/icons?i=prometheus,linux,ubuntu,bash,powershell,windows,vscode,pycharm,latex,notion&perline=10" alt="Environnements" />
+  <img src="https://skillicons.dev/icons?i=prometheus,linux,ubuntu,bash,powershell,windows,vscode,pycharm,latex,notion&perline=10" alt="Environnements" /><br/>
+  <img src="https://skillicons.dev/icons?i=threejs,d3,redux,npm,pnpm&perline=10" alt="Bibliothèques front-end" />
 </p>
 
 <p align="center">
@@ -66,6 +67,16 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
   <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square" alt="Tableau" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white" alt="TypeORM" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
+  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
+  <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" />
+  <img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white" alt="Lighthouse" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" />
 </p>
 
 <p align="center"><sub>Plus de 400 outils, langages et méthodes, détaillés par famille dans les tableaux ci-dessous.</sub></p>
@@ -190,6 +201,26 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 | APIs & back-end | Front-end & mobile | Outils |
 |-----------------|--------------------|--------|
 | FastAPI, Flask, Django, NestJS, Express, Node.js, Pydantic, GraphQL, OpenAPI et Swagger, TypeORM, Prisma | React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, Vue.js, Angular, Svelte, Redux, React Native et Expo, Flutter, Three.js, Leaflet et PostGIS, applications hors connexion | Streamlit, Dash, Gradio, Retool, Appsmith, Postman, Vite, Socket.IO |
+
+---
+
+### Architecture applicative & briques techniques
+
+Les briques que j'assemble pour transformer un modèle ou un besoin métier en outil complet, utilisé sur le terrain.
+
+| Brique | Ce qu'elle apporte | Technologies |
+|--------|--------------------|--------------|
+| API back-end modulaires | Architecture en modules, injection de dépendances, validation stricte des entrées, documentation OpenAPI générée automatiquement | NestJS, Express, TypeScript, class-validator, Swagger |
+| Données relationnelles & géospatiales | Modèle de données typé, migrations, requêtes spatiales | PostgreSQL, PostGIS, TypeORM, Supabase |
+| Authentification & sécurité applicative | Sessions par jetons, hachage des mots de passe, SSO OpenID Connect, limitation de débit, en-têtes HTTP sécurisés | JWT, bcrypt, OpenID Connect, NestJS Throttler, Helmet |
+| Fichiers & documents | Stockage objet avec URL signées, génération de PDF, traitement d'images, archives compressées, lecture et export Excel | AWS S3, PDFKit, Sharp, fflate, openpyxl, XlsxWriter |
+| Applications hors connexion | Application installable (PWA), stockage local, cache persistant et synchronisation des données | vite-plugin-pwa, IndexedDB (Dexie), TanStack Query |
+| Cartographie & SIG | Cartes interactives, projections cartographiques, import de fichiers géographiques | Leaflet, D3-geo, Proj4, Shapefile, TopoJSON, GeoJSON |
+| Interfaces web | Rendu serveur et applications monopage, gestion d'état, formulaires validés, design system | React, Next.js, Vite, React Router, Zustand, React Hook Form, Zod, Tailwind CSS |
+| Expérience visuelle | Scènes 3D, animations, défilement fluide, visualisations interactives | Three.js, GSAP, Lenis, D3.js |
+| Services IA exposés en API | API Python asynchrones avec envoi de fichiers, recherche hybride, agents outillés, intégration de modèles de langage | FastAPI, Uvicorn, Pydantic, LangGraph, BM25, Sentence-Transformers |
+| Qualité, tests & performance | Tests unitaires, d'API et de bout en bout, accessibilité, audits de performance, conventions de code | Jest, Vitest, Testing Library, Supertest, Playwright, axe-core, Lighthouse, ESLint, Prettier |
+| Environnements & livraison | Environnements de développement conteneurisés, déploiement continu, mesure d'audience | Dev Containers, Docker Compose, Vercel, Vercel Analytics |
 
 ---
 
