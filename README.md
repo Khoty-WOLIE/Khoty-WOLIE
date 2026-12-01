@@ -16,7 +16,7 @@
 
 ---
 
-## 👋 Hello, je suis Khoty Wolie !
+## Hello, je suis Khoty Wolie !
 
 Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadrage d'un besoin métier jusqu'au service surveillé en production. Mon parcours est parti du métier, puis s'est élargi vers l'analyse de données, la data science et l'ingénierie de l'IA. J'interviens aujourd'hui auprès de plusieurs entreprises, avec une attention particulière aux équipes de terrain, et je mène des travaux de recherche indépendants publiés avec leur code et leurs données.
 
@@ -25,7 +25,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
   <sub>Formations de référence en data science et en IA : CentraleSupélec et Mines Paris</sub>
 </p>
 
-### 🎯 Sept domaines d'expertise
+### Sept domaines d'expertise
 
 | | Domaine | Ce que j'apporte |
 |---|---|---|
@@ -39,7 +39,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-## 🛠️ Technologies
+## Technologies
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,r,postgres,mysql,mongodb,sqlite,redis,elasticsearch,kafka,rabbitmq&perline=10" alt="Langages et données" /><br/>
@@ -72,9 +72,9 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-## 🧠 Mes Compétences
+## Mes Compétences
 
-### 🔹 Langages de Programmation
+### Langages de Programmation
 
 | Python | R | SQL | NoSQL | Web | Excel/VBA | Power Query |
 |--------|----|-----|--------|-----------|-------------|--------------|
@@ -82,7 +82,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Données & Data Engineering
+### Données & Data Engineering
 
 | Volet | Outils |
 |-------|--------|
@@ -94,7 +94,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Analyse & Visualisation de Données
+### Analyse & Visualisation de Données
 
 | Visualisation | Outils d'analyse & BI | Environnements |
 |---------------|------------------|----------------|
@@ -102,7 +102,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Traitement & Préparation des Données
+### Traitement & Préparation des Données
 
 | Étapes | Méthodes & Outils |
 |--------|--------------------|
@@ -115,7 +115,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Machine Learning & Prévision
+### Machine Learning & Prévision
 
 | Type | Méthodes & Modèles |
 |------|---------------------|
@@ -128,7 +128,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Deep Learning pour le Langage & la Vision
+### Deep Learning pour le Langage & la Vision
 
 | Domaine | Méthodes & Outils |
 |---------|--------------------|
@@ -140,7 +140,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 IA Générative, RAG & Agents
+### IA Générative, RAG & Agents
 
 | Volet | Outils |
 |-------|--------|
@@ -155,7 +155,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Automatisation & Intégration
+### Automatisation & Intégration
 
 | No-code & low-code | Code & messages |
 |--------------------|-----------------|
@@ -163,7 +163,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Évaluation des Modèles & Performance
+### Évaluation des Modèles & Performance
 
 | Type de Modèle | Métriques |
 |----------------|-----------|
@@ -176,7 +176,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Tests Statistiques & Analyse de Variance
+### Tests Statistiques & Analyse de Variance
 
 | Tests Paramétriques | Tests Non Paramétriques |
 |---------------------|--------------------------|
@@ -185,7 +185,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Applications, Interfaces & API
+### Applications, Interfaces & API
 
 | APIs & back-end | Front-end & mobile | Outils |
 |-----------------|--------------------|--------|
@@ -193,7 +193,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Cloud, Hébergement & Calcul GPU
+### Cloud, Hébergement & Calcul GPU
 
 | Cloud & serveurs | Mise en ligne | Modèles en ligne & GPU |
 |------------------|---------------|------------------------|
@@ -201,7 +201,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 MLOps & Industrialisation
+### MLOps & Industrialisation
 
 | Conteneurs & CI/CD | Suivi des modèles & des données | Tests, qualité & observabilité |
 |--------------------|----------------------------------|--------------------------------|
@@ -210,7 +210,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Sécurité & Conformité
+### Sécurité & Conformité
 
 | Accès & identité | Protection | Conformité |
 |------------------|------------|------------|
@@ -218,7 +218,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Data Product Management · Pilotage stratégique de projets Data & IA
+### Data Product Management · Pilotage stratégique de projets Data & IA
 
 | Volet | Pratiques & Outils |
 |-------|---------------------|
@@ -230,7 +230,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Méthodologies de Travail & Gestion de Projet
+### Méthodologies de Travail & Gestion de Projet
 
 | Méthodes | Gestion de Projet | Collaboration & conception |
 |------------------|-------------------|-------------|
@@ -238,7 +238,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-### 🔹 Systèmes d'exploitation & Environnements Pro
+### Systèmes d'exploitation & Environnements Pro
 
 | OS | Logiciels Métier | Tests Logiciels |
 |----|------------------|------------------|
@@ -246,7 +246,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-## 📄 Publications
+## Publications
 
 | Prépublication | Code et données |
 |---|---|
@@ -255,7 +255,7 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-## 📊 Statistiques GitHub
+## Statistiques GitHub
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Khoty-WOLIE&theme=tokyonight" alt="Activité GitHub" />
@@ -268,13 +268,13 @@ Je conçois et j'industrialise des solutions Data et IA de bout en bout, du cadr
 
 ---
 
-## 📩 Me Contacter
+## Me Contacter
 
-📧 **[Email](mailto:ange.khoty@hotmail.com)**
+**[Email](mailto:ange.khoty@hotmail.com)**
 
-🔗 **[LinkedIn](https://www.linkedin.com/in/khoty-wolie-908116298/)**
+**[LinkedIn](https://www.linkedin.com/in/khoty-wolie-908116298/)**
 
-🚀 N'hésite pas à me contacter pour toute opportunité ou collaboration ! 🚀
+N'hésite pas à me contacter pour toute opportunité ou collaboration !
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C7293,100:0B3C5D&height=110&section=footer" alt="" />
