@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/khoty-wolie-908116298/"><img src="https://img.shields.io/badge/LinkedIn-Khoty%20Wolie-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ange.khoty@hotmail.com"><img src="https://img.shields.io/badge/Email-Me%20contacter-D14836?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <a href="mailto:khotywolie@gmail.com"><img src="https://img.shields.io/badge/Email-Me%20contacter-D14836?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
   <a href="https://doi.org/10.5281/zenodo.24678407"><img src="https://img.shields.io/badge/Publications-Zenodo-1682D4?style=for-the-badge&logo=zenodo&logoColor=white" alt="Publications" /></a>
 </p>
 
@@ -301,7 +301,7 @@ Les briques que j'assemble pour transformer un modèle ou un besoin métier en o
 
 ## Me Contacter
 
-**[Email](mailto:ange.khoty@hotmail.com)**
+**[Email](mailto:khotywolie@gmail.com)**
 
 **[LinkedIn](https://www.linkedin.com/in/khoty-wolie-908116298/)**
 
